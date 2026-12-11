@@ -66,7 +66,7 @@ il est historiquement utilisé.
 
 ### 1. IBM Z Xplore --- Fundamentals
 
--   [ ] Comprendre ce qu'est un Mainframe.
+-   [x] Comprendre ce qu'est un Mainframe.
 -   [ ] Découvrir l'architecture IBM Z.
 -   [ ] Comprendre le rôle de z/OS.
 -   [ ] Découvrir les caractéristiques des systèmes d'entreprise.
